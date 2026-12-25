@@ -1,3 +1,5 @@
 Rencana 3 bulan pertama
 * Belajar github sampai clear
 * Belajar Database
+* Belajar Fundamental Programming
+* Belajar AI atau Machine Learning
