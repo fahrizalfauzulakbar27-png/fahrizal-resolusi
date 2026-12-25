@@ -1,0 +1,3 @@
+Rencana 3 bulan pertama
+* Belajar github sampai clear
+* Belajar Database
