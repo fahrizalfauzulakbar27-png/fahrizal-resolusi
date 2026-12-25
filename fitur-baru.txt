@@ -1,5 +1,7 @@
 Rencana 3 bulan pertama
-* Belajar github sampai clear
+* Belajar Laravel Rust
 * Belajar Database
+* Belajar PostgreSQL
+* Belajar AI/Machine Learning
 * Belajar Fundamental Programming
 * Belajar AI atau Machine Learning
